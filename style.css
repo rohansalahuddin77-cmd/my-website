@@ -1,0 +1,156 @@
+/* ===== Rohan Salahuddin - Portfolio =====
+   Colours: black, white and pastel yellow */
+
+* { box-sizing: border-box; }
+
+/* Element selectors */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #fffdf2;
+  color: #1a1a1a;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, serif;
+}
+
+h2 {
+  margin-top: 0;
+  border-bottom: 3px solid #fde68a;
+  display: inline-block;
+  padding-bottom: 4px;
+}
+
+a { color: #1a1a1a; }
+
+/* Header and navigation (Flexbox) */
+header {
+  background-color: #111111;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.logo { margin: 0; font-size: 26px; }
+.logo span { color: #fde68a; }
+
+nav { display: flex; gap: 20px; }
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 4px;
+}
+nav a:hover { background-color: #333333; }
+nav a.active { background-color: #fde68a; color: #111111; }
+
+/* Main content and box model */
+main { max-width: 900px; margin: 20px auto; padding: 0 15px; }
+
+section {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+}
+
+/* ID selector */
+#welcome { border-left: 6px solid #111111; }
+
+/* Class selectors */
+.highlight { color: #8a6d00; font-weight: bold; }
+
+.hero, .about {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+.hero-text { flex: 1; min-width: 250px; }
+.hero img {
+  border-radius: 8px;
+  border: 4px solid #fde68a;
+}
+.profile {
+  border-radius: 50%;
+  border: 4px solid #111111;
+}
+.about div { flex: 1; min-width: 250px; }
+
+.btn {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 10px 20px;
+  background-color: #111111;
+  color: #fde68a;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: bold;
+}
+.btn:hover { background-color: #fde68a; color: #111111; }
+
+/* Skill cards (Flexbox) */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.card {
+  flex: 1;
+  min-width: 180px;
+  background-color: #fef9e1;
+  border: 1px solid #fde68a;
+  border-top: 5px solid #111111;
+  border-radius: 6px;
+  padding: 15px;
+}
+.card h3 { margin-top: 0; }
+
+/* Table */
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #cccccc; padding: 8px; text-align: left; }
+th { background-color: #111111; color: #fde68a; }
+tr:nth-child(even) { background-color: #fffbea; }
+.total { font-weight: bold; background-color: #fde68a !important; }
+
+/* Form */
+label { display: block; margin-top: 10px; font-weight: bold; }
+input, textarea, select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #bbbbbb;
+  border-radius: 4px;
+  font-family: Arial, sans-serif;
+}
+input:focus, textarea:focus, select:focus {
+  outline: 2px solid #fde68a;
+  border-color: #111111;
+}
+button {
+  margin-top: 12px;
+  padding: 10px 20px;
+  background-color: #111111;
+  color: #fde68a;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+button:hover { background-color: #333333; }
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #111111;
+  color: white;
+}
+footer p { margin: 0; }
